@@ -1,11 +1,11 @@
 {
   "store_id": "nordstrom",
-  "updated_at": "2026-11-29T15:56:16Z",
+  "updated_at": "2026-11-30T19:50:23Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at nordstrom.com",
-      "scraped_at": "2026-11-29T15:56:16Z",
+      "scraped_at": "2026-11-30T19:50:23Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
