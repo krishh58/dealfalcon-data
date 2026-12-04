@@ -1,11 +1,11 @@
 {
   "store_id": "chipotle",
-  "updated_at": "2026-12-03T08:29:57Z",
+  "updated_at": "2026-12-04T15:31:54Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at chipotle.com",
-      "scraped_at": "2026-12-03T08:29:57Z",
+      "scraped_at": "2026-12-04T15:31:54Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
