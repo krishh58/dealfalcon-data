@@ -1,11 +1,11 @@
 {
   "store_id": "homedepot",
-  "updated_at": "2026-12-04T15:31:54Z",
+  "updated_at": "2026-12-05T15:59:55Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at homedepot.com",
-      "scraped_at": "2026-12-04T15:31:54Z",
+      "scraped_at": "2026-12-05T15:59:55Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
