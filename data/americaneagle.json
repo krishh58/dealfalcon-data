@@ -1,11 +1,11 @@
 {
   "store_id": "americaneagle",
-  "updated_at": "2026-12-06T16:02:30Z",
+  "updated_at": "2026-12-07T20:22:54Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at ae.com",
-      "scraped_at": "2026-12-06T16:02:30Z",
+      "scraped_at": "2026-12-07T20:22:54Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
