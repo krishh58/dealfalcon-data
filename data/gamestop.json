@@ -1,11 +1,11 @@
 {
   "store_id": "gamestop",
-  "updated_at": "2026-12-08T19:12:12Z",
+  "updated_at": "2026-12-09T21:54:26Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at gamestop.com",
-      "scraped_at": "2026-12-08T19:12:12Z",
+      "scraped_at": "2026-12-09T21:54:26Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
