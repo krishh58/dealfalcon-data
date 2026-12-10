@@ -1,11 +1,11 @@
 {
   "store_id": "airbnb",
-  "updated_at": "2026-12-09T21:54:26Z",
+  "updated_at": "2026-12-10T23:40:05Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at airbnb.com",
-      "scraped_at": "2026-12-09T21:54:26Z",
+      "scraped_at": "2026-12-10T23:40:05Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
