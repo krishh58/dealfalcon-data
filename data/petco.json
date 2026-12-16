@@ -1,11 +1,11 @@
 {
   "store_id": "petco",
-  "updated_at": "2026-12-15T02:59:44Z",
+  "updated_at": "2026-12-16T02:43:13Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at petco.com",
-      "scraped_at": "2026-12-15T02:59:44Z",
+      "scraped_at": "2026-12-16T02:43:13Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
