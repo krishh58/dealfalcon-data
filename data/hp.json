@@ -1,11 +1,11 @@
 {
   "store_id": "hp",
-  "updated_at": "2026-12-16T17:40:58Z",
+  "updated_at": "2026-12-17T13:53:54Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at hp.com",
-      "scraped_at": "2026-12-16T17:40:58Z",
+      "scraped_at": "2026-12-17T13:53:54Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
