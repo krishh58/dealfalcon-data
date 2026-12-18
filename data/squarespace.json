@@ -1,11 +1,11 @@
 {
   "store_id": "squarespace",
-  "updated_at": "2026-12-17T13:53:54Z",
+  "updated_at": "2026-12-18T13:30:38Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at squarespace.com",
-      "scraped_at": "2026-12-17T13:53:54Z",
+      "scraped_at": "2026-12-18T13:30:38Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
