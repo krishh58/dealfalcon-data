@@ -1,11 +1,11 @@
 {
   "store_id": "nordvpn",
-  "updated_at": "2026-12-19T12:52:40Z",
+  "updated_at": "2026-12-20T12:57:55Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at nordvpn.com",
-      "scraped_at": "2026-12-19T12:52:40Z",
+      "scraped_at": "2026-12-20T12:57:55Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
