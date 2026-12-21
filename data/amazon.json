@@ -1,11 +1,11 @@
 {
   "store_id": "amazon",
-  "updated_at": "2026-12-20T12:57:55Z",
+  "updated_at": "2026-12-21T16:28:15Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at amazon.com",
-      "scraped_at": "2026-12-20T12:57:55Z",
+      "scraped_at": "2026-12-21T16:28:15Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
