@@ -1,11 +1,11 @@
 {
   "store_id": "target",
-  "updated_at": "2026-12-22T14:42:56Z",
+  "updated_at": "2026-12-23T14:31:17Z",
   "codes": [
     {
       "code": "TRUE",
       "description": "Discount at target.com",
-      "scraped_at": "2026-12-22T14:42:56Z",
+      "scraped_at": "2026-12-23T14:31:17Z",
       "ai_score": 0,
       "best_deal": false,
       "thumbs_up": 0,
